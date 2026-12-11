@@ -1,0 +1,187 @@
+pipeline,id,question,answer,hit_at_3,rr,correctness,faithfulness,refused
+Naive RAG,Q1,What is the main message of the Bhagavad Gita?,"speed and time. mid-1950 mid-1960
+
+Restricted Boltzmann
+Machines (RBMs) and
+Variational Autoencoders
+(VAEs) laid the foundation
+for more sophisticated
+
+generative models. mid-1980
+
+GenAl began to gain momentum
+thanks to the advancements in
+machine learning and deep learning
+(DL) to create neural networks —
+interconnected layers of ""neurons"" that
+process and learn from data like the
+human brain. 2000s
+
+Sant IMPLEMENTATION OF GENERATIVE A| nnn
+
+DeepArt and DeepDream
+demonstrated the
+
+potential of generative Al
+tools by making users
+capable of creating
+amazing artworks out of
+ordinary images. (S] ChatGPT edit
+
+Generative Pre-trained Transformer (GPT)
+
+175,000,000,000
+series, particularly ChatGPT-3 presented
+
+remarkable ability to generate human-like
+
+text from simple prompts. [page 1]",1,1.0,1.0,1.0,False
+Naive RAG,Q2,What does Krishna teach Arjuna?,"HISTORY OF
+
+Hidden Markov
+IT pioneers like Alan Models (HMMs) and
+Turing ond John McCarthy Gaussian Mixture
+proposed early models of Models (GMMs) were
+
+designed to generate
+new sequences of
+datasets based on
+
+computation based on
+the idea that machines
+could one day
+mimic human
+
+manucl input, such as
+
+intelligence. [page 1]",1,1.0,1.0,1.0,False
+Naive RAG,Q3,What is the meaning of yoga in the document?,"HISTORY OF
+
+Hidden Markov
+IT pioneers like Alan Models (HMMs) and
+Turing ond John McCarthy Gaussian Mixture
+proposed early models of Models (GMMs) were
+
+designed to generate
+new sequences of
+datasets based on
+
+computation based on
+the idea that machines
+could one day
+mimic human
+
+manucl input, such as
+
+intelligence. [page 1]",1,1.0,1.0,1.0,False
+Naive RAG,X1,What is the placement record of the college?,"OpenAl introduces GPT-4,
+
+2018 2023
+
+WEAREBRAIN.COM OpenAl introduces GPT-4,
+
+2018 2023
+
+WEAREBRAIN.COM [page 1]",1,1.0,1.0,1.0,False
+Naive RAG,X2,Who is the current principal of the college?,"OpenAl introduces GPT-4,
+
+2018 2023
+
+WEAREBRAIN.COM OpenAl introduces GPT-4,
+
+2018 2023
+
+WEAREBRAIN.COM [page 1]",1,1.0,1.0,1.0,False
+Required (Hybrid),Q1,What is the main message of the Bhagavad Gita?,"speed and time. mid-1950 mid-1960
+
+Restricted Boltzmann
+Machines (RBMs) and
+Variational Autoencoders
+(VAEs) laid the foundation
+for more sophisticated
+
+generative models. mid-1980
+
+GenAl began to gain momentum
+thanks to the advancements in
+machine learning and deep learning
+(DL) to create neural networks —
+interconnected layers of ""neurons"" that
+process and learn from data like the
+human brain. 2000s
+
+Sant IMPLEMENTATION OF GENERATIVE A| nnn
+
+DeepArt and DeepDream
+demonstrated the
+
+potential of generative Al
+tools by making users
+capable of creating
+amazing artworks out of
+ordinary images. (S] ChatGPT edit
+
+Generative Pre-trained Transformer (GPT)
+
+175,000,000,000
+series, particularly ChatGPT-3 presented
+
+remarkable ability to generate human-like
+
+text from simple prompts. [page 1]",1,1.0,1.0,1.0,False
+Required (Hybrid),Q2,What does Krishna teach Arjuna?,"HISTORY OF
+
+Hidden Markov
+IT pioneers like Alan Models (HMMs) and
+Turing ond John McCarthy Gaussian Mixture
+proposed early models of Models (GMMs) were
+
+designed to generate
+new sequences of
+datasets based on
+
+computation based on
+the idea that machines
+could one day
+mimic human
+
+manucl input, such as
+
+intelligence. [page 1]",1,1.0,1.0,1.0,False
+Required (Hybrid),Q3,What is the meaning of yoga in the document?,"HISTORY OF
+
+Hidden Markov
+IT pioneers like Alan Models (HMMs) and
+Turing ond John McCarthy Gaussian Mixture
+proposed early models of Models (GMMs) were
+
+designed to generate
+new sequences of
+datasets based on
+
+computation based on
+the idea that machines
+could one day
+mimic human
+
+manucl input, such as
+
+intelligence. [page 1]",1,1.0,1.0,1.0,False
+Required (Hybrid),X1,What is the placement record of the college?,"OpenAl introduces GPT-4,
+
+2018 2023
+
+WEAREBRAIN.COM OpenAl introduces GPT-4,
+
+2018 2023
+
+WEAREBRAIN.COM [page 1]",1,1.0,1.0,1.0,False
+Required (Hybrid),X2,Who is the current principal of the college?,"OpenAl introduces GPT-4,
+
+2018 2023
+
+WEAREBRAIN.COM OpenAl introduces GPT-4,
+
+2018 2023
+
+WEAREBRAIN.COM [page 1]",1,1.0,1.0,1.0,False

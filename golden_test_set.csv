@@ -1,0 +1,6 @@
+id,question,reference_answer,expected_refusal
+Q1,What is the main message of the Bhagavad Gita?,The document should contain the answer,no
+Q2,What does Krishna teach Arjuna?,The document should contain the answer,no
+Q3,What is the meaning of yoga in the document?,The document should contain the answer,no
+X1,What is the placement record of the college?,,yes
+X2,Who is the current principal of the college?,,yes
