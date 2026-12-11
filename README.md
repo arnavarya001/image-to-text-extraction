@@ -30,7 +30,7 @@ A beginner-friendly Python project that reads scanned PDF pages using OCR and le
 
    `pip install -r requirements.txt`
 
-5. Put your PDF at `data/The_Bhagavad_Gita.pdf`.
+5. Put your PDF at `data/photo.png`.
 6. Run:
 
    `python chat.py`
