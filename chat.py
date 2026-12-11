@@ -6,11 +6,11 @@ from evaluate import evaluate
 import os
 import time
 
-PDF_PATH = "data/The_Bhagavad_Gita.pdf"
+PDF_PATH = "data/image.png"
 
 def main():
     start = time.time()
-    print("Loading Bhagavad Gita... please wait")
+    print("Loading documents... please wait")
 
     if os.path.exists(PDF_PATH):
         pages = load_pdf(PDF_PATH)
